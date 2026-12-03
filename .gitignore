@@ -1,0 +1,12 @@
+data/
+resized/
+checkpoints/
+*.pth
+*.pt
+*.zip
+*.rar
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store

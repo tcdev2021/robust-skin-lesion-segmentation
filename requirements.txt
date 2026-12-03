@@ -1,0 +1,16 @@
+torch==2.14.1+cu130
+torchvision==0.29.1+cu130
+segmentation-models-pytorch==0.6.0
+albumentations==2.0.8
+opencv-python==5.0.0.93
+numpy==2.4.6
+pandas==2.2.3
+matplotlib==3.10.0
+scikit-learn==1.6.1
+
+# Additional dependencies used in the notebook (versions not recorded)
+ImageHash
+Pillow
+networkx
+tqdm
+gdown
